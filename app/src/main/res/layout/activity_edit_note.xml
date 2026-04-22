@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_primary">
+
+    
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingHorizontal="20dp"
+        android:paddingTop="48dp"
+        android:paddingBottom="16dp"
+        android:gravity="center_vertical">
+
+        <Button
+            android:id="@+id/editCancelButton"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="Cancel"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp"
+            android:background="@null"
+            android:padding="0dp"
+            android:minHeight="0dp" />
+
+        <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Edit Note"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:fontFamily="sans-serif-medium" />
+
+        <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1" />
+
+        <Button
+            android:id="@+id/editSaveButton"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="Save"
+            android:textColor="@color/accent_secondary"
+            android:textSize="14sp"
+            android:fontFamily="sans-serif-medium"
+            android:background="@null"
+            android:padding="0dp"
+            android:minHeight="0dp" />
+    </LinearLayout>
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/border" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Title" android:textSize="12sp" android:textColor="@color/text_secondary"
+                android:fontFamily="sans-serif-medium" android:letterSpacing="0.06"
+                android:layout_marginBottom="6dp" />
+            <EditText
+                android:id="@+id/editTitleEditText"
+                android:layout_width="match_parent" android:layout_height="52dp"
+                android:background="@drawable/input_bg" android:paddingHorizontal="16dp"
+                android:textSize="15sp" android:textColor="@color/text_primary"
+                android:textColorHint="@color/text_hint" android:layout_marginBottom="14dp" />
+
+            
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Subject" android:textSize="12sp" android:textColor="@color/text_secondary"
+                android:fontFamily="sans-serif-medium" android:letterSpacing="0.06"
+                android:layout_marginBottom="6dp" />
+            <EditText
+                android:id="@+id/editSubjectEditText"
+                android:layout_width="match_parent" android:layout_height="52dp"
+                android:background="@drawable/input_bg" android:paddingHorizontal="16dp"
+                android:textSize="15sp" android:textColor="@color/text_primary"
+                android:textColorHint="@color/text_hint" android:layout_marginBottom="14dp" />
+
+            
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Topic" android:textSize="12sp" android:textColor="@color/text_secondary"
+                android:fontFamily="sans-serif-medium" android:letterSpacing="0.06"
+                android:layout_marginBottom="6dp" />
+            <EditText
+                android:id="@+id/editTopicEditText"
+                android:layout_width="match_parent" android:layout_height="52dp"
+                android:background="@drawable/input_bg" android:paddingHorizontal="16dp"
+                android:textSize="15sp" android:textColor="@color/text_primary"
+                android:textColorHint="@color/text_hint" android:layout_marginBottom="14dp" />
+
+            
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Folder" android:textSize="12sp" android:textColor="@color/text_secondary"
+                android:fontFamily="sans-serif-medium" android:letterSpacing="0.06"
+                android:layout_marginBottom="6dp" />
+            <EditText
+                android:id="@+id/editFolderEditText"
+                android:layout_width="match_parent" android:layout_height="52dp"
+                android:background="@drawable/input_bg" android:paddingHorizontal="16dp"
+                android:hint="e.g. School, Work, Personal"
+                android:textSize="15sp" android:textColor="@color/text_primary"
+                android:textColorHint="@color/text_hint" android:layout_marginBottom="24dp" />
+
+            
+            <Button
+                android:id="@+id/editSaveButtonLarge"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="Save Changes"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:fontFamily="sans-serif-medium"
+                android:background="@drawable/btn_primary"
+                android:stateListAnimator="@null"
+                android:elevation="0dp" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

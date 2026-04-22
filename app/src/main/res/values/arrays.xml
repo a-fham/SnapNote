@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="filter_options">
+        <item>All Notes</item>
+        <item>By Date</item>
+        <item>By Subject</item>
+        <item>By Topic</item>
+    </string-array>
+</resources>
